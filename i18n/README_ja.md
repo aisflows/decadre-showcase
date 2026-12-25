@@ -1,4 +1,4 @@
-﻿# DeCadre Showcase — AI 動画リファレンス解析・プロンプト・Remote MCP ドキュメント
+# DeCadre Showcase — AI 動画リファレンス解析・プロンプト・Remote MCP ドキュメント
 
 [English](../README.md) | [Русский](README_ru.md) | [中文](README_zh.md) | **日本語** | [한국어](README_ko.md) | [Português (BR)](README_pt.md) | [العربية (RTL)](README_ar.md)
 
@@ -16,9 +16,10 @@
 
 ## 主な出力（最大 3.5分 / 210秒 / 200 MB · 11言語）
 
-1. **画像・動画・音声 AI プロンプト：** `Nano Banana / Seedream`、`Midjourney`、`Ref Swap`（`Pro`）、`Seedance`、`Kling`、`Wan`、`Suno`、`Seed Audio 1.5`、`ElevenLabs`、シーン別 AI チャット用パック。
-2. **色・音・リズム・絵コンテ：** タイムコード同期の静止画フレーム（元動画の MP4 再配布なし・解析後に自動削除）、Rec.709 `33×33×33` `.cube` 3D LUT と 5 色パレット、`LUFS` / `BPM` / ビートグリッド、クリーン字幕。
-3. **8 形式のタイムライン書き出し：** `CapCut`、`HyperFrames`、`Remotion`、`FFmpeg`（`Standard + Pro`）、`DaVinci Resolve`、`Premiere Pro`、`Final Cut Pro`、`Blender`（`Pro`）。
+1. **`Pro Deep` 目玉 — ワンクリック `Frames + Prompts (.zip)` AI リメイクパック：** 全シーン静止画（`frames/B01…Bnn.jpg`）＋統合 `PROMPTS.md`（各シーン `Nano Banana / Seedream`、`Midjourney V9`、`Ref Swap @image1+@image2`、`Video Motion B02+` の 4 種＋一括生成ガイド）を 1 ファイルで ChatGPT / AI エージェントへ渡せます。完全版 `workspace_bundle.zip` には画像重複なしの軽量 `01_FOR_AGENTS/PROMPTS.md` を同梱。
+2. **画像・動画・音声 AI プロンプト：** `Nano Banana / Seedream`、`Midjourney V9`、`Ref Swap`（`Pro`）、`Seedance`、`Kling`、`Wan`、`Suno`、`Seed Audio 1.5`、`ElevenLabs`。
+3. **色・音・リズム・絵コンテ：** タイムコード同期の静止画フレーム（元動画の MP4 再配布なし・解析後に自動削除）、Rec.709 `33×33×33` `.cube` 3D LUT と 5 色パレット、`LUFS` / `BPM` / ビートグリッド、クリーン字幕。
+4. **2タブ `Export`（8 形式のタイムライン）：** `Standard · Base`（ロックなし：`CapCut`［プロジェクト・`.cube`・`.srt`・音声情報、JPG は別枠または全体 ZIP］、`HyperFrames`、`Remotion`、`FFmpeg`）／ `Pro · Remake & Studio`（`Frames + Prompts (.zip)` ＋ `DaVinci Resolve`、`Premiere Pro`、`Final Cut Pro`、`Blender`）。
 
 ## サンプルプレビュー（*Sintel HD Trailer*, CC0）
 

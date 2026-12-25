@@ -1,4 +1,4 @@
-﻿<div dir="rtl">
+<div dir="rtl">
 
 # DeCadre Showcase — محلل الفيديو بالذكاء الاصطناعي والأوامر وتوثيق Remote MCP
 
@@ -18,9 +18,10 @@
 
 ## ماذا يقدم DeCadre (حتى 3.5 دقيقة / 210 ثانية / 200 MB · 11 لغة)
 
-1. **أوامر الذكاء الاصطناعي (صور وفيديو وصوت):** `Nano Banana / Seedream`، `Midjourney`، `Ref Swap` (`Pro`)، `Seedance`، `Kling`، `Wan`، `Suno`، `Seed Audio 1.5`، `ElevenLabs` وحزمة جاهزة لكل مشهد لمحادثات الذكاء الاصطناعي.
-2. **الألوان والصوت والإيقاع ولوحة المشاهد:** إطارات متزامنة زمنياً (دون إعادة توزيع مقاطع MP4، ويُحذف الفيديو بعد التحليل)، ملف LUT ثلاثي الأبعاد `.cube` Rec.709 `33×33×33` ولوحة ألوان، قياس `LUFS` و`BPM` وشبكة الإيقاع وترجمات نظيفة.
-3. **8 مشاريع جاهزة للتصدير:** `CapCut`، `HyperFrames`، `Remotion`، `FFmpeg` (`Standard + Pro`) و`DaVinci Resolve`، `Premiere Pro`، `Final Cut Pro`، `Blender` (`Pro`).
+1. **ميزة `Pro Deep` الرئيسية — حزمة `Frames + Prompts (.zip)` بنقرة واحدة:** كل إطارات المشاهد (`frames/B01…Bnn.jpg`) مع ملف `PROMPTS.md` موحّد يضم الأنواع الأربعة للأوامر (`Nano Banana / Seedream`، `Midjourney V9`، `Ref Swap @image1+@image2`، `Video Motion B02+`) وتعليمات التوليد المجمّع لـ ChatGPT أو وكلاء الذكاء الاصطناعي. داخل الحزمة الكاملة `workspace_bundle.zip` يوجد `01_FOR_AGENTS/PROMPTS.md` خفيف يشير إلى `story_frames/` دون تكرار الصور.
+2. **أوامر الذكاء الاصطناعي (صور وفيديو وصوت):** `Nano Banana / Seedream`، `Midjourney V9`، `Ref Swap` (`Pro`)، `Seedance`، `Kling`، `Wan`، `Suno`، `Seed Audio 1.5`، `ElevenLabs`.
+3. **الألوان والصوت والإيقاع ولوحة المشاهد:** إطارات متزامنة زمنياً (دون إعادة توزيع مقاطع MP4، ويُحذف الفيديو بعد التحليل)، ملف LUT ثلاثي الأبعاد `.cube` Rec.709 `33×33×33` ولوحة ألوان، قياس `LUFS` و`BPM` وشبكة الإيقاع وترجمات نظيفة.
+4. **شاشة تصدير بعلامتي تبويب (8 مشاريع جاهزة):** `Standard · Base` (بدون أقفال: `CapCut` *［المشروع و`.cube` و`.srt` وبيانات الصوت؛ صور JPG تُحمّل من قسم الإطارات أو الأرشيف الكامل］*، `HyperFrames`، `Remotion`، `FFmpeg`) و`Pro · Remake & Studio` (`Frames + Prompts (.zip)` + `DaVinci Resolve`، `Premiere Pro`، `Final Cut Pro`، `Blender`).
 
 ## معاينة (*Sintel HD Trailer*, CC0)
 

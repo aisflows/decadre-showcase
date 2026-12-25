@@ -1,4 +1,4 @@
-﻿# DeCadre Showcase — Analisador de Vídeo por IA, Prompts e Docs do Remote MCP
+# DeCadre Showcase — Analisador de Vídeo por IA, Prompts e Docs do Remote MCP
 
 [English](../README.md) | [Русский](README_ru.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | **Português (BR)** | [العربية (RTL)](README_ar.md)
 
@@ -16,9 +16,10 @@ SaaS de código fechado. Este repositório reúne capturas reais da interface, u
 
 ## O que o DeCadre entrega (até 3,5 min / 210s / 200 MB · 11 idiomas)
 
-1. **Prompts de IA (imagem, vídeo e áudio):** `Nano Banana / Seedream`, `Midjourney`, `Ref Swap` (`Pro`), `Seedance`, `Kling`, `Wan`, `Suno`, `Seed Audio 1.5`, `ElevenLabs` e pacote por cena para chat de IA.
-2. **Cor, áudio, ritmo e storyboard:** frames sincronizados por timecode (sem redistribuir MP4 original; vídeo excluído após análise), LUT 3D `.cube` Rec.709 `33×33×33` + paleta de 5 cores, `LUFS`, `BPM`, grade de batidas e legendas limpas.
-3. **8 linhas do tempo prontas:** `CapCut`, `HyperFrames`, `Remotion`, `FFmpeg` (`Standard + Pro`) e `DaVinci Resolve`, `Premiere Pro`, `Final Cut Pro`, `Blender` (`Pro`).
+1. **Destaque `Pro Deep` — `Frames + Prompts (.zip)` em 1 clique:** todos os frames-chave das cenas (`frames/B01…Bnn.jpg`) + `PROMPTS.md` unificado com os 4 tipos de prompt por cena (`Nano Banana / Seedream`, `Midjourney V9`, `Ref Swap @image1+@image2`, `Video Motion B02+`) e instruções de geração em lote para ChatGPT ou agente de IA. No `workspace_bundle.zip` completo, o `01_FOR_AGENTS/PROMPTS.md` aponta para `story_frames/` sem duplicar imagens.
+2. **Prompts de IA (imagem, vídeo e áudio):** `Nano Banana / Seedream`, `Midjourney V9`, `Ref Swap` (`Pro`), `Seedance`, `Kling`, `Wan`, `Suno`, `Seed Audio 1.5`, `ElevenLabs`.
+3. **Cor, áudio, ritmo e storyboard:** frames sincronizados por timecode (sem redistribuir MP4 original; vídeo excluído após análise), LUT 3D `.cube` Rec.709 `33×33×33` + paleta de 5 cores, `LUFS`, `BPM`, grade de batidas e legendas limpas.
+4. **Exportação em 2 abas (8 linhas do tempo):** `Standard · Base` (sem bloqueios: `CapCut` *[projeto, `.cube`, `.srt` e passaporte de áudio; os JPGs ficam no pacote de frames ou no ZIP completo]*, `HyperFrames`, `Remotion`, `FFmpeg`) e `Pro · Remake & Studio` (`Frames + Prompts (.zip)` + `DaVinci Resolve`, `Premiere Pro`, `Final Cut Pro`, `Blender`).
 
 ## Prévia de amostra (*Sintel HD Trailer*, CC0)
 

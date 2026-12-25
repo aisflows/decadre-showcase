@@ -1,4 +1,4 @@
-﻿# DeCadre Showcase — AI Video Reference Analyzer, Prompts & Remote MCP
+# DeCadre Showcase — AI Video Reference Analyzer, Prompts & Remote MCP
 
 **English** | [Русский](i18n/README_ru.md) | [中文](i18n/README_zh.md) | [日本語](i18n/README_ja.md) | [한국어](i18n/README_ko.md) | [Português (BR)](i18n/README_pt.md) | [العربية (RTL)](i18n/README_ar.md)
 
@@ -12,11 +12,11 @@
 | :---: | :---: |
 | [<img src="assets/01-decadre-overview-live-1920x1080.png" alt="Live DeCadre Overview screenshot" />](assets/01-decadre-overview-live-1920x1080.png) | [<img src="assets/04-decadre-prompts-live-1920x1080.png" alt="Live DeCadre Prompts screenshot" />](assets/04-decadre-prompts-live-1920x1080.png) |
 
-| Color Palette & 33³ .cube LUT (Live UI) | Export Hub — 8 Ready Packs (Live UI) |
+| Color Palette & 33³ .cube LUT (Live UI) | Export Hub — Standard & Pro Packs (Live UI) |
 | :---: | :---: |
 | [<img src="assets/02-decadre-color-lut-live-1920x1080.png" alt="Live DeCadre Color and 3D LUT screenshot" />](assets/02-decadre-color-lut-live-1920x1080.png) | [<img src="assets/03-decadre-export-hub-live-1920x1080.png" alt="Live DeCadre Export Hub screenshot" />](assets/03-decadre-export-hub-live-1920x1080.png) |
 
-<sub>*Real, unedited live PNG screenshots captured directly from DeCadre Web Studio (`aisflows.com/decadre/`, Pro Deep mode on a public Geely EX2 commercial).*</sub>
+<sub>*Real, unedited live PNG screenshots captured from DeCadre Web Studio (`aisflows.com/decadre/`, Pro Deep mode on a public Geely EX2 commercial).*</sub>
 
 Closed-source SaaS. This repo showcases real UI captures, a compact CC0 sample preview, and Remote MCP connection docs.
 
@@ -32,18 +32,20 @@ Closed-source SaaS. This repo showcases real UI captures, a compact CC0 sample p
 
 Drop any reference video up to **3.5 minutes (210s) / 200 MB** (`MP4`, `MOV`, `WEBM`, or public Google Drive / Dropbox / direct HTTPS link). In **~1–2 minutes**, DeCadre breaks it down across **11 languages** (including full Arabic RTL):
 
+- **Flagship `Pro Deep` — 1-Click `Frames + Prompts (.zip)` AI Remake Pack:**
+  - One ready archive for ChatGPT or any AI agent: all scene keyframes (`frames/B01…Bnn.jpg`) + a unified `PROMPTS.md` with all 4 prompt types per scene (`Nano Banana / Seedream`, `Midjourney V9`, `Ref Swap @image1+@image2`, `Video Motion B02+`) + batch generation instructions.
+  - Inside the full `workspace_bundle.zip` (`Pro`), a lightweight `01_FOR_AGENTS/PROMPTS.md` links straight to `story_frames/` with no duplicate images.
 - **AI prompts (Image, Video, Music & Sound):**
-  - **Image:** `Nano Banana / Seedream`, `Midjourney`, plus **Ref Swap (`Pro`)** for replacing a character, product, brand, or location inside a frame.
-  - **Video:** `Seedance`, `Kling`, `Wan`.
+  - **Image:** `Nano Banana / Seedream`, `Midjourney V9`, plus **Ref Swap (`Pro`)** for replacing a character, product, brand, or location inside a frame.
+  - **Video:** `Seedance`, `Kling`, `Wan` (incl. `Video Motion B02+` in `Pro Deep`).
   - **Music, voice & SFX:** `Suno`, `Seed Audio 1.5`, `ElevenLabs`.
-  - **Per-scene AI chat bundle:** flat 2-file scene pack ready to drop into any AI chat.
 - **Color, sound, rhythm & storyboard:**
   - Timed storyboard frames (no ripped MP4 clips redistributed in cloud archives; uploaded raw videos are deleted after analysis).
   - Rec.709 `33×33×33` `.cube` 3D LUT + unified 5-color palette.
   - Loudness (`LUFS`), tempo (`BPM`), beat grid, clean subtitles, and silent-video support.
-- **8 ready timelines & exports:**
-  - **Standard + Pro:** `CapCut`, `HyperFrames`, `Remotion`, `FFmpeg`.
-  - **Pro:** `DaVinci Resolve`, `Adobe Premiere Pro`, `Apple Final Cut Pro`, `Blender` (3D Previs).
+- **Clean 2-tab `Export` Hub (8 ready timelines & packs):**
+  - **`Standard · Base` (1 cr, 0 locks):** `CapCut` *(project, `.cube`, `.srt`, audio passport — JPG frames download separately via `Scene Frames JPG` or the full archive)*, `HyperFrames`, `Remotion`, `FFmpeg`, `Scene Frames JPG`, `LUT .cube`, original audio `.mp3`, script/markers/subtitles, and lightweight AI-agent context.
+  - **`Pro · Remake & Studio` (2 cr, +1 cr upgrade):** `Frames + Prompts (.zip)` AI Remake Pack + 4 pro studio packs (`DaVinci Resolve`, `Adobe Premiere Pro`, `Apple Final Cut Pro`, `Blender` 3D Previs).
 
 ---
 

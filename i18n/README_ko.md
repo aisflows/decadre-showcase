@@ -1,4 +1,4 @@
-﻿# DeCadre Showcase — AI 영상 레퍼런스 분석, 프롬프트 & Remote MCP 문서
+# DeCadre Showcase — AI 영상 레퍼런스 분석, 프롬프트 & Remote MCP 문서
 
 [English](../README.md) | [Русский](README_ru.md) | [中文](README_zh.md) | [日本語](README_ja.md) | **한국어** | [Português (BR)](README_pt.md) | [العربية (RTL)](README_ar.md)
 
@@ -16,9 +16,10 @@
 
 ## 주요 출력 (최대 3.5분 / 210초 / 200 MB · 11개 언어)
 
-1. **이미지·영상·오디오 AI 프롬프트:** `Nano Banana / Seedream`, `Midjourney`, `Ref Swap`(`Pro`), `Seedance`, `Kling`, `Wan`, `Suno`, `Seed Audio 1.5`, `ElevenLabs`, 씬별 AI 채팅용 묶음.
-2. **색·오디오·리듬·스토리보드:** 타임코드 동기 정지 프레임(원본 MP4 재배포 없음 · 분석 후 자동 삭제), Rec.709 `33×33×33` `.cube` 3D LUT 및 5색 팔레트, `LUFS` / `BPM` / 비트 그리드, 깔끔한 자막.
-3. **8종 타임라인 내보내기:** `CapCut`, `HyperFrames`, `Remotion`, `FFmpeg`(`Standard + Pro`), `DaVinci Resolve`, `Premiere Pro`, `Final Cut Pro`, `Blender`(`Pro`).
+1. **`Pro Deep` 핵심 — 원클릭 `Frames + Prompts (.zip)` AI 리메이크 팩:** 모든 씬 키프레임(`frames/B01…Bnn.jpg`)과 통합 `PROMPTS.md`(씬별 `Nano Banana / Seedream`, `Midjourney V9`, `Ref Swap @image1+@image2`, `Video Motion B02+` + 일괄 생성 안내)를 하나의 ZIP으로 묶어 ChatGPT/AI 에이전트에 바로 전달합니다. 전체 `workspace_bundle.zip`에는 이미지 중복 없는 경량 `01_FOR_AGENTS/PROMPTS.md`가 포함됩니다.
+2. **이미지·영상·오디오 AI 프롬프트:** `Nano Banana / Seedream`, `Midjourney V9`, `Ref Swap`(`Pro`), `Seedance`, `Kling`, `Wan`, `Suno`, `Seed Audio 1.5`, `ElevenLabs`.
+3. **색·오디오·리듬·스토리보드:** 타임코드 동기 정지 프레임(원본 MP4 재배포 없음 · 분석 후 자동 삭제), Rec.709 `33×33×33` `.cube` 3D LUT 및 5색 팔레트, `LUFS` / `BPM` / 비트 그리드, 깔끔한 자막.
+4. **2탭 `Export`(8종 타임라인):** `Standard · Base`(잠금 없음: `CapCut`[프로젝트·`.cube`·`.srt`·오디오 정보, JPG 프레임은 별도 다운로드 또는 전체 ZIP], `HyperFrames`, `Remotion`, `FFmpeg`) / `Pro · Remake & Studio`(`Frames + Prompts (.zip)` + `DaVinci Resolve`, `Premiere Pro`, `Final Cut Pro`, `Blender`).
 
 ## 샘플 미리보기 (*Sintel HD Trailer*, CC0)
 

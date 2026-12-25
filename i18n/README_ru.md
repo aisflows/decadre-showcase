@@ -1,4 +1,4 @@
-﻿# DeCadre Showcase — AI-анализатор видео, промпты и документация Remote MCP
+# DeCadre Showcase — AI-анализатор видео, промпты и документация Remote MCP
 
 [English](../README.md) | **Русский** | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Português (BR)](README_pt.md) | [العربية (RTL)](README_ar.md)
 
@@ -18,9 +18,12 @@
 
 Загрузите любой ролик до **3,5 мин (210 с) / 200 МБ** (`MP4`, `MOV`, `WEBM` или публичная ссылка Google Drive / Dropbox / HTTPS). За **~1–2 минуты** DeCadre раскладывает его на **11 языках** (включая русский и полный арабский RTL):
 
-1. **Промпты для Image / Video / Audio AI:** `Nano Banana / Seedream`, `Midjourney`, `Ref Swap` (`Pro`), `Seedance`, `Kling`, `Wan`, `Suno`, `Seed Audio 1.5`, `ElevenLabs` + компактный пакет сцены для любого AI-чата.
-2. **Цвет, звук, ритм и раскадровка:** покадровые заглушки с точным таймингом (без раздачи чужих MP4; исходник удаляется после анализа), Rec.709 `33×33×33` `.cube` 3D LUT и единая палитра, `LUFS`, `BPM`, бит-сетка и чистые субтитры.
-3. **8 готовых таймлайнов:** `CapCut`, `HyperFrames`, `Remotion`, `FFmpeg` (`Standard + Pro`) и `DaVinci Resolve`, `Adobe Premiere Pro`, `Final Cut Pro`, `Blender` (`Pro`).
+1. **Главный козырь `Pro Deep` — 1-клик архив `Frames + Prompts (.zip)`:** все стоп-кадры сцен (`frames/B01…Bnn.jpg`) + сводный `PROMPTS.md` со всеми 4 типами промптов на каждую сцену (`Nano Banana / Seedream`, `Midjourney V9`, `Ref Swap @image1+@image2`, `Video Motion B02+`) и инструкцией для пакетной генерации в ChatGPT / AI-агенте. Внутри полного архива `workspace_bundle.zip` (`Pro`) лежит лёгкий `01_FOR_AGENTS/PROMPTS.md` со ссылками на `story_frames/` без дублирования картинок.
+2. **Промпты для Image / Video / Audio AI:** `Nano Banana / Seedream`, `Midjourney V9`, `Ref Swap` (`Pro`), `Seedance`, `Kling`, `Wan`, `Suno`, `Seed Audio 1.5`, `ElevenLabs`.
+3. **Цвет, звук, ритм и раскадровка:** покадровые заглушки с точным таймингом (без раздачи чужих MP4; исходник удаляется после анализа), Rec.709 `33×33×33` `.cube` 3D LUT и единая палитра, `LUFS`, `BPM`, бит-сетка и чистые субтитры.
+4. **2-вкладочный `Export` (8 готовых таймлайнов):**
+   - **`Standard · База` (1 кр., без замков):** `CapCut` *(проект, `.cube`, `.srt` и паспорт звука; кадры `JPG` скачиваются отдельно через «Кадры сцен JPG» или «Весь разбор .zip»)*, `HyperFrames`, `Remotion`, `FFmpeg`, кадры, LUT, `.mp3`, субтитры и лёгкий контекст для AI-агента.
+   - **`Pro · Ремейк и Студия` (2 кр., доплата `+1 кр.`):** `Frames + Prompts (.zip)` + 4 проф. пакета (`DaVinci Resolve`, `Adobe Premiere Pro`, `Final Cut Pro`, `Blender` 3D-превиз).
 
 ## Превью (*Sintel HD Trailer*, CC0)
 

@@ -1,4 +1,4 @@
-﻿# DeCadre Showcase — AI 视频参考分析、多模型提示词与 Remote MCP 文档
+# DeCadre Showcase — AI 视频参考分析、多模型提示词与 Remote MCP 文档
 
 [English](../README.md) | [Русский](README_ru.md) | **中文** | [日本語](README_ja.md) | [한국어](README_ko.md) | [Português (BR)](README_pt.md) | [العربية (RTL)](README_ar.md)
 
@@ -19,9 +19,10 @@
 
 上传 **3.5 分钟（210 秒）/ 200 MB** 以内的参考视频，约 **1–2 分钟** 输出 **11 种语言**（含简体中文与阿拉伯语 RTL）的结构化结果：
 
-1. **画面 / 视频 / 音频 AI 提示词：** `Nano Banana / Seedream`、`Midjourney`、`Ref Swap`（`Pro`）、`Seedance`、`Kling`、`Wan`、`Suno`、`Seed Audio 1.5`、`ElevenLabs` 与单场 AI 对话打包。
-2. **调色、音频、节拍与分镜：** 精确时间轴分镜帧（云端不重分发原片 MP4，原视频解析后自动删除）、Rec.709 `33×33×33` `.cube` 3D LUT 与主色板、`LUFS` / `BPM` / 节拍表与干净字幕。
-3. **8 套时间线导出：** `CapCut`、`HyperFrames`、`Remotion`、`FFmpeg`（`Standard + Pro`）以及 `DaVinci Resolve`、`Premiere Pro`、`Final Cut Pro`、`Blender`（`Pro`）。
+1. **`Pro Deep` 核心亮点 — 一键 `Frames + Prompts (.zip)` AI 复刻包：** 内含全部场景关键帧（`frames/B01…Bnn.jpg`）与汇总 `PROMPTS.md`（每场包含 `Nano Banana / Seedream`、`Midjourney V9`、`Ref Swap @image1+@image2`、`Video Motion B02+` 四类提示词及批量生成说明），直接丢给 ChatGPT / AI 代理即可开跑。完整 `workspace_bundle.zip` 内含轻量化 `01_FOR_AGENTS/PROMPTS.md`（引用 `story_frames/`，无重复图片）。
+2. **画面 / 视频 / 音频 AI 提示词：** `Nano Banana / Seedream`、`Midjourney V9`、`Ref Swap`（`Pro`）、`Seedance`、`Kling`、`Wan`、`Suno`、`Seed Audio 1.5`、`ElevenLabs`。
+3. **调色、音频、节拍与分镜：** 精确时间轴分镜帧（云端不重分发原片 MP4，原视频解析后自动删除）、Rec.709 `33×33×33` `.cube` 3D LUT 与主色板、`LUFS` / `BPM` / 节拍表与干净字幕。
+4. **双标签导出中心（8 套时间线）：** `Standard · Base`（无锁：`CapCut`［含工程、`.cube`、`.srt` 与音频信息，JPG 分镜帧需在分镜或完整包单独下载］、`HyperFrames`、`Remotion`、`FFmpeg`）；`Pro · Remake & Studio`（`Frames + Prompts (.zip)` + `DaVinci Resolve`、`Premiere Pro`、`Final Cut Pro`、`Blender`）。
 
 ## 精简样本预览（*Sintel HD Trailer*, CC0）
 
