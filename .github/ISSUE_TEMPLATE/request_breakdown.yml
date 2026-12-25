@@ -1,0 +1,48 @@
+name: Request a CC0 breakdown
+description: Suggest a public CC0 / permission-cleared video to break down and publish in this showcase repo.
+title: "[Breakdown Request] "
+labels: ["breakdown-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We publish real, verified sample outputs (storyboards, `.cube` LUT, beat grid, 8 NLE/code/Blender packs, prompts) inside [`samples/`](https://github.com/aisflows/decadre-showcase/tree/main/samples).
+
+        **Important:** Only submit videos that are **CC0 / Creative Commons / public domain** or your own original video with permission to share breakdowns publicly.
+  - type: input
+    id: video_url
+    attributes:
+      label: Public video link (max 3.5 min / 210s)
+      description: Direct HTTPS link to a CC0 / Creative Commons / your own original video.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: priority_packs
+    attributes:
+      label: Which outputs matter most to you?
+      multiple: true
+      options:
+        - Timed storyboard frames + BXX_AI_BLOCK.zip
+        - Rec.709 33³ .cube 3D LUT + canonical palette
+        - Audio passport (LUFS / BPM / beat grid) + clean SRT
+        - CapCut / DaVinci Resolve / Premiere XML / Final Cut Pro
+        - HyperFrames / Remotion TSX / FFmpeg
+        - Blender 3D Previs (PREVIS_HANDOFF.json + scene_setup.py)
+        - Multi-language prompts (including AR RTL)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: License & context
+      description: Mention the license (e.g., CC0, CC-BY, own footage) and what you want to test.
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Rights confirmation
+      options:
+        - label: I confirm this video is CC0 / permissively licensed or my own work, and its breakdown outputs may be published publicly in this repo.
+          required: true

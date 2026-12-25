@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: DeCadre Web Studio (1 free Standard run)
+    url: https://aisflows.com/decadre/
+    about: Try DeCadre directly in your browser without installing anything.
+  - name: Glama Remote MCP Listing
+    url: https://glama.ai/mcp/connectors/com.aisflows/de-cadre
+    about: Health status, tool schema, and setup notes for Remote HTTP MCP.

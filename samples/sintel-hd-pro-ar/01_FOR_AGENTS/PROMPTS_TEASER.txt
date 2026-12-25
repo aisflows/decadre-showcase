@@ -1,0 +1,6 @@
+﻿# DeCadre Sample Teaser — Sintel HD Trailer (CC0)
+# Full per-scene packs (Image, Video, Ref Swap, Suno, Seed Audio 1.5, ElevenLabs)
+# are generated inside https://aisflows.com/decadre/
+
+[SHOT 01] B01 (00:00-00:08)
+IMAGE: A majestic snowy mountain peak enveloped in thick ice fog under an overcast winter sky. A hooded fantasy explorer carrying a wooden staff stands on the rocky ledge, framed against sweeping mountain ridges covered in powdery white snow and frozen grey cliffs. Framed as a medium shot, eye-level angle with deep focus and natural daylight key. Palette: neutral grey, charcoal grey, deep shadow black.
