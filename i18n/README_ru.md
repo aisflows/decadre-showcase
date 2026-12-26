@@ -2,7 +2,7 @@
 
 [English](../README.md) | **Русский** | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Português (BR)](README_pt.md) | [العربية (RTL)](README_ar.md)
 
-[![DeCadre MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.aisflows/de-cadre/badges/score.svg)](https://glama.ai/mcp/connectors/com.aisflows/de-cadre)
+[![DeCadre MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.aisflows/de-cadre/badges/score.svg)](https://glama.ai/mcp/connectors/com.aisflows/de-cadre) <a href="https://www.saashub.com/decadre-by-ais-flows"><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" height="20" alt="DeCadre by AIS FLOWS — Approved on SaaSHub" /></a>
 
 <p align="center">
   <img src="../assets/decadre-live-preview.webp" width="960" alt="Превью DeCadre: AI-анализатор видео-референсов — промпты, цвет, ритм и экспорт" />
