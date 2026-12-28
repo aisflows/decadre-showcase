@@ -28,6 +28,20 @@ Closed-source SaaS. This repo showcases real UI captures, a compact CC0 sample p
 
 ---
 
+## Official Launch Trailer
+
+[![DeCadre — Official Launch Trailer](https://img.youtube.com/vi/h0Jw_3C1sXI/maxresdefault.jpg)](https://youtu.be/h0Jw_3C1sXI)
+
+DeCadre is a video analyzer I've spent several months building. It breaks any clip down into clear pieces for AI creators, scriptwriters, cinematographers, colorists, sound designers, and editors. For Blender, it provides the data you need to rebuild scenes in 3D and adapt them to your own idea.
+
+You can use it the traditional way—open the finished report right in your browser, online or offline. Or hand separate task- and role-specific packs to your own AI agent so it can help you put a video together based on the reference and your concept.
+
+At its core, it's a universal outlet for any editing app and any AI chat that can edit on your behalf—and a steady source of ideas for your videos.
+
+Watch on YouTube: https://youtu.be/h0Jw_3C1sXI
+
+---
+
 ## What DeCadre Does
 
 Drop any reference video up to **3.5 minutes (210s) / 200 MB** (`MP4`, `MOV`, `WEBM`, or public Google Drive / Dropbox / direct HTTPS link). In **~1–2 minutes**, DeCadre breaks it down across **11 languages** (including full Arabic RTL):
